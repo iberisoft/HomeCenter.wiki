@@ -16,7 +16,7 @@ Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases) to a
 
 ## Make Home Center as Raspbian Service
 
-Run `sudo systemctl edit --full home-center` and enter/paste the following text into:
+Run `sudo systemctl edit --force --full home-center` and enter/paste the following text into:
 
 ```
 [Unit]
@@ -81,7 +81,7 @@ sudo apt install -y mosquitto
 
 ## Make Zigbee2mqtt as Raspbian Service
 
-Run `sudo systemctl edit --full zigbee2mqtt` and enter/paste the following text into:
+Run `sudo systemctl edit --force --full zigbee2mqtt` and enter/paste the following text into:
 
 ```
 [Unit]
