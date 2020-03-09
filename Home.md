@@ -50,6 +50,11 @@ Enable the service to start on boot:
 sudo systemctl enable home-center
 ```
 
+View the service log:
+```
+sudo journalctl -u home-center -f
+```
+
 ## Install Zigbee2mqtt
 
 Install Node.js and some other components:
@@ -108,4 +113,9 @@ sudo systemctl start zigbee2mqtt
 Enable the service to start on boot:
 ```
 sudo systemctl enable zigbee2mqtt
+```
+
+View the service log:
+```
+sudo journalctl -u zigbee2mqtt -f
 ```
