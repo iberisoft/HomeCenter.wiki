@@ -12,7 +12,7 @@ sudo apt full-upgrade
 
 ## Install Home Center
 
-Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases) to a temp folder then unzip the `linux-arm` folder's content to a deployment folder, e.g. `/home/pi/HomeCenter`.
+Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases) to a temp folder then unzip the `linux-arm` folder's content to a deployment folder, e.g. `/home/pi/HomeCenter`. Make the web service executable by `sudo chmod +x HomeExplorer`.
 
 ## Make Home Center as Raspbian Service
 
