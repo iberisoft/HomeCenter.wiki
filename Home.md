@@ -1,6 +1,6 @@
-# Installation Guide on Raspberry Pi
+# Installation Guide on [Raspberry Pi](https://www.raspberrypi.org/)
 
-## Install Rasbian
+## Install [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
 
 Flash the latest [Raspbian](https://www.raspberrypi.org/downloads/raspbian/). One should configure a Wi-Fi connection at least during the installation.
 
@@ -55,7 +55,7 @@ View the service log:
 sudo journalctl -u home-center -f
 ```
 
-## Install Zigbee2mqtt
+## Install [Zigbee2mqtt](https://www.zigbee2mqtt.io/)
 
 Install Node.js and some other components:
 ```
@@ -77,14 +77,14 @@ npm ci
 
 It is possible to run zigbee2mqtt manually by `npm start` although making it as service is preferred.
 
-## Install MQTT Broker
+## Install [MQTT](http://mqtt.org/) Broker
 
-Install Eclipse Mosquitto - the most popular MQTT broker:
+Install [Eclipse Mosquitto](https://mosquitto.org/) - the most popular MQTT broker:
 ```
 sudo apt install -y mosquitto
 ```
 
-## Make Zigbee2mqtt as Raspbian Service
+## Make [Zigbee2mqtt](https://www.zigbee2mqtt.io/) as Raspbian Service
 
 Run `sudo systemctl edit --force --full zigbee2mqtt` and enter/paste the following text into:
 
