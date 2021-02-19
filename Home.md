@@ -25,7 +25,7 @@ Description=Home automation project
 [Service]
 WorkingDirectory=/home/pi/HomeCenter
 ExecStartPre=/bin/sleep 5
-ExecStart=/home/pi/HomeCenter/HomeExplorer
+ExecStart=./HomeExplorer
 Restart=always
 RestartSec=10
 KillSignal=SIGINT
