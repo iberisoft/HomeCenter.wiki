@@ -18,7 +18,7 @@ Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases) to a
 
 Run `sudo systemctl edit --force --full home-center` and enter/paste the following text into:
 
-```
+```ini
 [Unit]
 Description=Home automation project
 
@@ -88,7 +88,7 @@ sudo apt install -y mosquitto
 
 Run `sudo systemctl edit --force --full zigbee2mqtt` and enter/paste the following text into:
 
-```
+```ini
 [Unit]
 Description=zigbee2mqtt
 After=network.target
