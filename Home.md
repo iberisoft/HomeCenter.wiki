@@ -1,8 +1,8 @@
-# Installation Guide on [Raspberry Pi](https://www.raspberrypi.org/)
+# Installation Guide on [Raspberry Pi](https://www.raspberrypi.com/)
 
-## Install [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
+## Install [Raspberry Pi OS](https://www.raspberrypi.com/software/)
 
-Flash the latest [Raspbian](https://www.raspberrypi.org/downloads/raspbian/). One should configure a Wi-Fi connection at least during the installation.
+Flash the latest [Raspberry Pi OS](https://www.raspberrypi.com/software/).
 
 Update the system's package list then upgrade all installed packages to their latest versions:
 ```
@@ -10,11 +10,11 @@ sudo apt update
 sudo apt full-upgrade
 ```
 
-## Install Home Center
+## Install HomeCenter
 
-Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases) to a temp folder then unzip the `linux-arm` folder's content to a deployment folder, e.g. `/home/pi/HomeCenter`. Make the web service executable by `sudo chmod +x HomeExplorer`.
+Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases), the file ending with `linux-arm` to a deployment folder, e.g. `/home/pi/HomeCenter`. Make the web service executable by `sudo chmod +x HomeExplorer`.
 
-## Make Home Center as Raspbian Service
+## Make HomeCenter as Service
 
 Run `sudo systemctl edit --force --full home-center` and enter/paste the following text into:
 
