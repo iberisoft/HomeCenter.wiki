@@ -12,7 +12,17 @@ sudo apt full-upgrade
 
 ## Install HomeCenter
 
-Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases), the file ending with `linux-arm` to a deployment folder, e.g. `/home/pi/HomeCenter`. Make the web service executable by `sudo chmod +x HomeExplorer`.
+Copy the latest [Release](https://github.com/iberisoft/HomeCenter/releases), the file ending with `linux-arm` to a deployment folder, e.g. `/home/pi/HomeCenter`. Make the web service executable:
+```
+sudo chmod +x HomeExplorer
+```
+
+## Running HomeCenter
+
+HomeCenter can simply run as console applications:
+```
+./HomeExplorer --urls http://*:5000
+```
 
 ## Make HomeCenter as Service
 
@@ -25,7 +35,7 @@ Description=Home automation project
 [Service]
 WorkingDirectory=/home/pi/HomeCenter
 ExecStartPre=/bin/sleep 5
-ExecStart=./HomeExplorer
+ExecStart=./HomeExplorer --urls http://*:5000
 Restart=always
 RestartSec=10
 KillSignal=SIGINT
