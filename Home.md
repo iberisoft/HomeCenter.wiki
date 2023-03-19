@@ -24,9 +24,14 @@ HomeCenter can simply run as console applications:
 ./HomeExplorer --urls http://*:5000
 ```
 
-## Make HomeCenter as Service
+## Make HomeCenter a Service
 
-Run `sudo systemctl edit --force --full home-center` and enter/paste the following text into:
+To create the service, run:
+```
+sudo systemctl edit --force --full home-center
+```
+
+Enter/paste the following text in the opened editor:
 
 ```ini
 [Unit]
@@ -35,7 +40,7 @@ Description=Home automation project
 [Service]
 WorkingDirectory=/home/pi/HomeCenter
 ExecStartPre=/bin/sleep 5
-ExecStart=./HomeExplorer --urls http://*:5000
+ExecStart=/home/pi/HomeCenter/HomeExplorer --urls http://*:5000
 Restart=always
 RestartSec=10
 KillSignal=SIGINT
